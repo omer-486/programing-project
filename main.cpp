@@ -8,7 +8,7 @@ int main(){
 matrix m,m1,m2;
 string s,s1;
 char op;
-int power;
+float power;
 getline(cin,s);
 cin>>op;
 cin.ignore();
